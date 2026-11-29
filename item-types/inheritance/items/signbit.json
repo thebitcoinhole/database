@@ -5,9 +5,18 @@
   "company": "signbit",
   "payment-methods": {
     "btc-on-chain": {
-      "value": "NO",
-      "flag": "negative",
-      "supported": false
+      "value": "YES",
+      "flag": "positive",
+      "supported": true,
+      "texts": [
+        "Customers can pay in bitcoin for a vault, a plan or any service by opening a ticket or emailing support@signbit.io."
+      ],
+      "links": [
+        {
+          "title": "Pricing",
+          "url": "https://signbit.io/pricing"
+        }
+      ]
     },
     "btc-lightning": {
       "value": "NO",
