@@ -1,0 +1,60 @@
+{
+  "id": "11-sats-bitcoin-inheritance-kit",
+  "name": "11 Sats Bitcoin Inheritance Kit",
+  "short-description": "A map for your heirs, never your keys",
+  "purchasable": true,
+  "basic-information": {
+    "year": {
+      "value": "2026"
+    },
+    "publisher": {
+      "value": "11 Sats"
+    },
+    "pages": {
+      "value": "120"
+    }
+  },
+  "authorship": {
+    "authors": {
+      "value": "11 Sats"
+    },
+    "website": {
+      "value": "Website",
+      "url": "https://11sats.com/"
+    },
+    "twitter": {
+      "value": "@11sats",
+      "url": "https://x.com/11sats"
+    },
+    "nostr": {
+      "value": "11 Sats",
+      "url": "https://primal.net/p/npub1a4ucnkxmkr74szsw7m8sxga0ax8r7pkcq3necfmxtgvf3la694fq9xfhzc"
+    },
+    "youtube": {
+      "value": "-"
+    }
+  },
+  "format": {
+    "ebook": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
+    "paperback": {
+      "value": "NO",
+      "supported": false,
+      "flag": "negative"
+    },
+    "hardcover": {
+      "value": "NO",
+      "supported": false,
+      "flag": "negative"
+    },
+    "audiobook": {
+      "value": "NO",
+      "supported": false,
+      "flag": "negative"
+    }
+  },
+  "description": "A wallet-neutral Bitcoin inheritance planning kit for self-custody holders: a 120-page guide, 52 editable templates and an offline letter generator, with chapters for 13 countries (UK, US, Canada, Australia, Ireland, Germany, France, Spain, Netherlands, Switzerland, New Zealand, Singapore, UAE). Keeps the map for heirs separate from the keys and never asks for a seed phrase. Sold for bitcoin only, over Lightning or on-chain."
+}
