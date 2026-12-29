@@ -1,0 +1,13 @@
+{
+  "brand": {
+    "value": "Flick Wallet"
+  },
+  "website": {
+    "value": "flickwallet.app",
+    "url": "https://flickwallet.app"
+  },
+  "github": {
+    "value": "xianwen/flickwallet",
+    "url": "https://github.com/xianwen/flickwallet"
+  }
+}

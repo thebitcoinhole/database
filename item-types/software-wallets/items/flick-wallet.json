@@ -1,0 +1,54 @@
+{
+  "id": "flick-wallet",
+  "name": "Flick Wallet",
+  "company": "flick-wallet",
+  "networks": {
+    "bitcoin-only": {
+      "value": "NO",
+      "supported": false
+    },
+    "btc-mainnet": {
+      "value": "YES",
+      "supported": true
+    }
+  },
+  "android-support": {
+    "android-supported": {
+      "value": "YES",
+      "supported": true,
+      "texts": [
+        "Requires arm64 Android 12 or later."
+      ]
+    },
+    "android-apk-support": {
+      "value": "YES",
+      "supported": true,
+      "links": [
+        {
+          "title": "Android releases",
+          "url": "https://github.com/xianwen/flickwallet/releases"
+        }
+      ]
+    },
+    "android-tech-stack": {
+      "value": "Kotlin and Rust"
+    },
+    "android-source-available": {
+      "value": "YES",
+      "supported": true,
+      "links": [
+        {
+          "title": "Source code",
+          "url": "https://github.com/xianwen/flickwallet"
+        }
+      ]
+    },
+    "android-open-source": {
+      "value": "YES",
+      "supported": true
+    },
+    "android-license": {
+      "value": "GPL-3.0-only"
+    }
+  }
+}
